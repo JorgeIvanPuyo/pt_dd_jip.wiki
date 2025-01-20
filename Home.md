@@ -6,15 +6,25 @@
 
 ### Índice de Contenidos
 
-1. [Instrucciones para Desplegar la Aplicación en Local](#instrucciones-para-desplegar-la-aplicaci%C3%B3n-en-local)
-2. [Enunciado](#enunciado)
-3. [Tablero Kanban](#tablero-kanban)
-4. [Funcionalidades y Alcance](#funcionalidades-y-alcance)
-5. [Vistas de Arquitectura](#vistas-de-arquitectura)
-6. [Consideraciones de Arquitectura](#consideraciones-de-arquitectura)
-7. [Selección de Tecnologías](#selecci%C3%B3n-de-tecnolog%C3%ADas)
-8. [UX/UI Mockups y Paleta de Colores](#uxui-mockups-y-paleta-de-colores)
-9. [Documentación de la API](#documentaci%C3%B3n-de-la-api)
+## 1. [Instrucciones para Desplegar la Aplicación en Local](#instrucciones-para-desplegar-la-aplicaci%C3%B3n-en-local)
+---
+
+## 2. [Enunciado](https://github.com/JorgeIvanPuyo/pt_dd_jip/wiki/Enunciado)
+
+---
+## 3. [Tablero Kanban](https://github.com/JorgeIvanPuyo/pt_dd_jip/wiki/Tablero)
+---
+## 4. [Funcionalidades y Alcance](https://github.com/JorgeIvanPuyo/pt_dd_jip/wiki/Funcionalidades-y-alcance)
+---
+## 5. [Vistas de Arquitectura](https://github.com/JorgeIvanPuyo/pt_dd_jip/wiki/Vistas-de-arquitectura)
+---
+## 6. [Consideraciones de Arquitectura](https://github.com/JorgeIvanPuyo/pt_dd_jip/wiki/Consideraciones-de-arquitectura)
+---
+## 7. [Selección de Tecnologías](https://github.com/JorgeIvanPuyo/pt_dd_jip/wiki/Tecnologias)
+---
+## 8. [UX/UI Mockups y Paleta de Colores](https://github.com/JorgeIvanPuyo/pt_dd_jip/wiki/UX-UI)
+---
+## 9. [Documentación de la API](https://github.com/JorgeIvanPuyo/pt_dd_jip/wiki/Documentacion-de-la-API)
 
 ---
 
@@ -37,12 +47,7 @@
 
 4. Accede a la aplicación en [http://localhost:3000](http://localhost:3000).
 
----
 
-## Enunciado
-[Ver documento completo](./Enunciado.pdf)
-
----
 
 ## Tablero Kanban
 [Ver documento completo](./Tablero_Kanban.pdf)
