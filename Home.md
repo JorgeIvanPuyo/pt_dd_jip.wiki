@@ -36,5 +36,21 @@
 
 4. Accede a la aplicación en [http://localhost:3000](http://localhost:3000).
 
+## Instrucciones para correr pruebas unitarias
+
+1. Con la aplicación corriendo entrar al contenedor del backend: 
+ ```bash
+ docker exec -it delivery-app-app-1 bash
+ ```
+
+2. Dentro del contenedor ingresar al entorno virtual de pipenv:
+ ```bash
+ pipenv shell
+ ```
+3. Dentro de la shell de pipenv ejecutar:
+ ```bash
+ pytest
+ ```
+
 
 
