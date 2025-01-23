@@ -1,6 +1,6 @@
 # API Documentation
 
-## Endpoints for Rutas
+## **Endpoints para Rutas**
 
 ### 1. Crear una nueva ruta
 **Endpoint:** `POST /rutas/`  
@@ -10,8 +10,7 @@
   "notas": "string",
   "fecha_programada": "YYYY-MM-DD",
   "conductor": {
-    "id": "integer",
-    "nombre": "string"
+    "id": "integer"
   }
 }
 ```
@@ -30,6 +29,7 @@
 ```
 - **400 Bad Request:** Campos obligatorios faltantes.
 - **404 Not Found:** Conductor no encontrado.
+- **400 Bad Request:** La ruta con el ID ya existe.
 
 ---
 
@@ -74,8 +74,7 @@
   "notas": "string",
   "fecha_programada": "YYYY-MM-DD",
   "conductor": {
-    "id": "integer",
-    "nombre": "string"
+    "id": "integer"
   },
   "ordenes": [
     {
@@ -150,7 +149,7 @@
 
 ---
 
-## Endpoints for Ordenes
+## **Endpoints para Ordenes**
 
 ### 1. Crear una nueva orden
 **Endpoint:** `POST /ordenes/`  
@@ -247,7 +246,7 @@
 
 ---
 
-## Endpoints for Conductores
+## **Endpoints para Conductores**
 
 ### 1. Crear un nuevo conductor
 **Endpoint:** `POST /conductores/`  
@@ -330,7 +329,9 @@
 ```
 - **404 Not Found:** Conductor no encontrado.
 
-## Endpoint: Obtener detalles de una ruta (Base de datos o JSON Server)
+---
+
+## **Endpoint: Obtener detalles de una ruta (Base de datos o JSON Server)**
 
 ### Descripción
 Este endpoint permite buscar una ruta por su ID en la base de datos. Si no se encuentra en la base de datos, intenta buscar la información en un servicio externo (JSON Server). Retorna los detalles de la ruta en un formato estándar, incluyendo datos del conductor y órdenes asociadas.
@@ -412,3 +413,35 @@ Código de estado: `500`
 ### Notas adicionales
 - El campo `conductor.nombre` se completa solo si el conductor está registrado en la base de datos.
 - Los datos provenientes del JSON Server son formateados para seguir el mismo estándar que la base de datos interna.
+
+---
+
+## **Utilidades**
+
+### Poblar base de datos
+**Endpoint:** `POST /utilidades/poblar`  
+**Descripción:** Pobla la base de datos con datos de ejemplo, incluyendo conductores, rutas y órdenes.
+
+**Respuestas:**
+- **201 Created:**
+```json
+{
+    "message": "Base de datos poblada con éxito",
+    "conductores": 12,
+    "rutas": 10,
+    "ordenes": 10
+}
+```
+- **200 OK:** Si la base de datos ya estaba poblada.
+```json
+{
+    "message": "La base de datos ya está poblada"
+}
+```
+- **500 Internal Server Error:**
+```json
+{
+    "error": "<detalles del error>"
+}
+```
+
